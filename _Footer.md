@@ -2,7 +2,7 @@
 ## 1.Docker
 ###การเข้าใช้และการออกจาก docker images
 
-**ดู images ที่รันทั้งหมดจากคำสั้ง** docker ps -a
+**ดู images ที่รันทั้งหมดจากคำสั้ง** docker ps -a อ้างอิง https://docs.docker.com/reference/commandline/ps/
 
 **ดู images ในเครื่องจากคำสั่ง** docker images 
 
@@ -11,14 +11,16 @@
 
 ### Start/Stop
 
-**-Start** ใช้คำสั่ง docker (ID of images) start // พิมพ์ ID แค่ 4-5 ตัวก็ได้ครับ 
+**-Start** ใช้คำสั่ง docker start (ID of images) // พิมพ์ ID แค่ 4-5 ตัวก็ได้ครับ อ้างอิง https://docs.docker.com/reference/commandline/start/
 
-**-Stop** ใช้คำสั่ง docker (ID of images) stop // พิมพ์ ID แค่ 4-5 ตัวก็ได้ครับ
+**-Stop** ใช้คำสั่ง docke stop (ID of images) // พิมพ์ ID แค่ 4-5 ตัวก็ได้ครับ อ้างอิง https://docs.docker.com/reference/commandline/stop/
 
 ## 2.Centos
 
 ### การ mapport เครื่อง centos(host) กับ เครื่อง VM (Guest)
 ใช้ตอนสั่งรัน images คือ docker run -it -p (host port):(guest port) (name of images) เช่น docker -it -p 50:80 centos/xampp คือการสั่งรัน images ชื่อ centos/xampp และ mapport 80 ของมันเข้ากับ port 50 ของเครื่อง host(เครื่องที่ run docker) 
+
+อ้างอิง https://docs.docker.com/userguide/usingdocker/
 
 ## 3.Lighttpd
 
