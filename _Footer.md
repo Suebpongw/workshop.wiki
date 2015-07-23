@@ -1,5 +1,5 @@
 #**สรุป เกี่ยวกับ project**
-## Docker
+## 1.Docker
 ###การเข้าใช้และการออกจาก docker images
 
 **ดู images ที่รันทั้งหมดจากคำสั้ง** docker ps -a
@@ -15,12 +15,12 @@
 
 **-Stop** ใช้คำสั่ง docker (ID of images) stop // พิมพ์ ID แค่ 4-5 ตัวก็ได้ครับ
 
-## Centos
+## 2.Centos
 
 ### การ mapport เครื่อง centos(host) กับ เครื่อง VM (Guest)
 ใช้ตอนสั่งรัน images คือ docker run -it -p (host port):(guest port) (name of images) เช่น docker -it -p 50:80 centos/xampp คือการสั่งรัน images ชื่อ centos/xampp และ mapport 80 ของมันเข้ากับ port 50 ของเครื่อง host(เครื่องที่ run docker) 
 
-## Lighttpd
+## 3.Lighttpd
 
 ### การ set proxy module หรือ mod_proxy ของ lighttpd เพื่อให้ทำงานเป็น proxy server ระหว่างเครื่องที่รัน docker กับเครื่อง ภายนอก
 
